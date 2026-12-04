@@ -82,6 +82,7 @@ Create a batch file named on the desktop. The batch file need to have a variable
 
 
 ## OUTPUT
+<img width="807" height="186" alt="image" src="https://github.com/user-attachments/assets/9b879093-8870-476e-a2b5-d38fca5549f8" />
 
 
 
@@ -96,6 +97,7 @@ Handle invalid inputs for the continuation prompt (Y/N) gracefully.
 
 
 ## OUTPUT
+<img width="1540" height="393" alt="image" src="https://github.com/user-attachments/assets/f421aa3e-dc42-4bc1-bb42-ab43fb74c941" />
 
 
 
@@ -107,6 +109,7 @@ Write a batch file that uses a FOR loop to iterate over a sequence of numbers (1
 
 ## OUTPUT
 
+<img width="1253" height="368" alt="image" src="https://github.com/user-attachments/assets/ec81fa54-4a37-4172-a946-68935f863759" />
 
 
 
@@ -119,6 +122,7 @@ Use pause to keep the command window open after displaying the message.
 Expected Output (if the file exists):
 
 ## OUTPUT
+<img width="1127" height="388" alt="image" src="https://github.com/user-attachments/assets/83154ed3-92ce-4bb9-9aa8-d0187968e3cf" />
 
 
 Write a batch script that displays a simple menu with three options:
@@ -130,6 +134,7 @@ The script should repeatedly display the menu until the user chooses to exit. Us
 
 ## OUTPUT
 
+<img width="897" height="772" alt="image" src="https://github.com/user-attachments/assets/a80359e1-a9c0-4ecb-9b8d-7461483d4416" />
 
 
 # RESULT:
