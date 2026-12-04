@@ -25,41 +25,54 @@ Execute the necessary commands/batch file for the desired output.
 Create a directory named "my-folder"
 
 ## COMMAND AND OUTPUT
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a2ad2fc7-9dec-41f3-a73a-82776cc5ab35" />
+
 
 Remove the directory "my-folder"
 
 ## COMMAND AND OUTPUT
+<img width="1917" height="235" alt="image" src="https://github.com/user-attachments/assets/79027b59-79e1-49f5-9a82-085cbfaadae3" />
+
 
 
 Create the file Rose.txt
 
 ## COMMAND AND OUTPUT
+<img width="1706" height="832" alt="image" src="https://github.com/user-attachments/assets/8afe1043-013b-4d67-977f-bb58c2c2215e" />
 
 
 Create the file hello.txt using echo and redirection
 
 ## COMMAND AND OUTPUT
+<img width="1486" height="335" alt="image" src="https://github.com/user-attachments/assets/69793665-7a0f-41fb-8b9a-ba11fe1acc2f" />
 
 Copy the file hello.txt into the file hello1.txt
 
 ## COMMAND AND OUTPUT
+<img width="1192" height="257" alt="image" src="https://github.com/user-attachments/assets/d43ab44b-36d5-4514-9ec7-bac35d10edd6" />
+
 
 Remove the file hello1.txt
 
 ## COMMAND AND OUTPUT
+<img width="1300" height="566" alt="image" src="https://github.com/user-attachments/assets/cec49195-c1c4-40f1-804b-9777712e3f96" />
 
 List out the file hello1.txt in the current directory
 
 ## COMMAND AND OUTPUT
+<img width="966" height="275" alt="image" src="https://github.com/user-attachments/assets/62e0f4ff-74d1-4f82-9f9d-5a5ceb9e01ae" />
 
 List out all the associated file extensions 
 
 ## COMMAND AND OUTPUT
+<img width="1121" height="975" alt="image" src="https://github.com/user-attachments/assets/9e17c1fd-76c8-49e1-a245-2a39eac71181" />
 
 
 Compare the file hello.txt and rose.txt
 
 ## COMMAND AND OUTPUT
+<img width="1257" height="402" alt="image" src="https://github.com/user-attachments/assets/a7cebdb3-dcf1-4131-bb9f-f41cf1e3f3a7" />
+
 
 ## Exercise 2: Advanced Batch Scripting
 Create a batch file named on the desktop. The batch file need to have a variable assigned with a desired name for ex. name="John" and display as "Hello, John".
